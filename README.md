@@ -140,6 +140,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 ##### [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering)
 ##### [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
 ##### [How to build an AI chief of staff with ChatGPT, Claude or Gemini (Opitor)](https://opitor.com/guides/how-to-build-an-ai-chief-of-staff)
+##### [Year-end close checklist with ChatGPT, Claude or Copilot: 15 checks and 6 prompts (Agents Finance)](https://agentsfinance.io/entries/guide-year-end-close-checklist-chatgpt-claude-copilot/)
 
 ---
 ## Additional Resources
