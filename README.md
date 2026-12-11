@@ -111,6 +111,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 - [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) — LottieFiles agent skill of motion design principles (timing, easing, choreography, Disney principles adapted for UI) that agents apply before writing animation code in any library
 - [genjutsu](https://github.com/AThevon/genjutsu) — Agent skills for interface motion (`cast`), product visual design (`paint`) and multi-agent website builds (`bunshin`) across Web, Jetpack Compose and SwiftUI; proposes an interaction plan for approval before writing code
 - [Lenis](https://github.com/darkroomengineering/lenis) — Smooth-scroll library whose repository ships an agent skill from its authors (`skills/lenis`) for setting up and debugging Lenis, including GSAP ScrollTrigger sync, WebGL scroll sync and React, Next.js, Vue and Nuxt integration
+- [MotionSites](https://www.motionsites.ai/) — Library of prompts for generating animated hero sections and landing pages with AI coding tools such as Cursor and Lovable
 
 ---
 ## Announcements :eyes:
