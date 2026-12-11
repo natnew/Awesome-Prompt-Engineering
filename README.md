@@ -107,6 +107,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 - [REA (morluto-rea)](https://github.com/Pothome/morluto-rea) — CLI and MCP server that lets coding agents investigate how a feature in existing software works, using native analysis, website and Electron capture, and reproducible evidence records; runs locally on macOS and does not recover original source code
 - [Sharpen](https://github.com/melthond/sharpen) — Claude Code plugin that, when turned on, rewrites each eligible prompt into a specific one using the conversation, the codebase and the installed skills, agents and MCP tools, and shows it for approval before any work starts.
 - [GSAP Skills](https://github.com/greensock/gsap-skills) — Official GreenSock agent skills that teach coding agents correct GSAP usage: core API, timelines, ScrollTrigger, plugins, React/Vue/Svelte integration and performance
+- [Design DNA](https://github.com/zanwei/design-dna) — Agent skill that turns reference UIs (screenshots, images or URLs) into a structured JSON profile of design tokens, qualitative style and visual effects, then generates matching UI from new content
 
 ---
 ## Announcements :eyes:
