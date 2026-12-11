@@ -108,6 +108,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 - [Sharpen](https://github.com/melthond/sharpen) — Claude Code plugin that, when turned on, rewrites each eligible prompt into a specific one using the conversation, the codebase and the installed skills, agents and MCP tools, and shows it for approval before any work starts.
 - [GSAP Skills](https://github.com/greensock/gsap-skills) — Official GreenSock agent skills that teach coding agents correct GSAP usage: core API, timelines, ScrollTrigger, plugins, React/Vue/Svelte integration and performance
 - [Design DNA](https://github.com/zanwei/design-dna) — Agent skill that turns reference UIs (screenshots, images or URLs) into a structured JSON profile of design tokens, qualitative style and visual effects, then generates matching UI from new content
+- [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) — LottieFiles agent skill of motion design principles (timing, easing, choreography, Disney principles adapted for UI) that agents apply before writing animation code in any library
 
 ---
 ## Announcements :eyes:
