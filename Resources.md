@@ -69,6 +69,7 @@ A practitioner's guide to learning resources for building, deploying, evaluating
 | **Prompt Engineering Guide (DAIR.AI)** | Comprehensive techniques across models | All practitioners | [promptingguide.ai](https://www.promptingguide.ai/) |
 | **Learn Prompting** | Structured course from basics to advanced | Beginners to intermediate | [learnprompting.org](https://learnprompting.org/) |
 | **DeepLearning.AI: ChatGPT Prompt Engineering** | Practical prompt engineering with Andrew Ng | Developers, data scientists | [deeplearning.ai](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) |
+| **AIDAN** | Structured prompt and context design (arranging instructions, examples, documents, conversation history, and tool results, and evaluating outputs) across 15 AI practice tracks, with free daily web practice and free PDF course books (Korean, English via ?lang=en, Japanese, Simplified Chinese). | Practitioners from beginners to engineers | [aidan.agentcat.app](https://aidan.agentcat.app/) |
 | **Google Prompt Design Guide** | Gemini-specific prompting strategies | Developers using Google AI | [ai.google.dev](https://ai.google.dev/gemini-api/docs/prompting-intro) |
 
 ### Key Reading
