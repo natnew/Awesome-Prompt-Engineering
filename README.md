@@ -89,6 +89,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 - [agent-opt](https://github.com/future-agi/agent-opt) — Evaluation-driven prompt and agent workflow optimisation using search, meta-prompting, PromptWizard, and GEPA
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — Records a run at the model-provider boundary and replays it offline, so a prompt change shows up as a byte-level divergence instead of a differently-worded answer
 
+- [ShardEval](https://github.com/aniketatgithub/shardeval) — Shards eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate
 ### Safety & Guardrails
 
 - [Guardrails AI](https://www.guardrailsai.com/) — Define schemas and constraints for model outputs
