@@ -112,6 +112,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 - [genjutsu](https://github.com/AThevon/genjutsu) — Agent skills for interface motion (`cast`), product visual design (`paint`) and multi-agent website builds (`bunshin`) across Web, Jetpack Compose and SwiftUI; proposes an interaction plan for approval before writing code
 - [Lenis](https://github.com/darkroomengineering/lenis) — Smooth-scroll library whose repository ships an agent skill from its authors (`skills/lenis`) for setting up and debugging Lenis, including GSAP ScrollTrigger sync, WebGL scroll sync and React, Next.js, Vue and Nuxt integration
 - [MotionSites](https://www.motionsites.ai/) — Library of prompts for generating animated hero sections and landing pages with AI coding tools such as Cursor and Lovable
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Multilingual clinical reference platform (v1.2.0) with 5 installable `SKILL.md` skills (`medical-qa-research`, `lab-result-interpreter`, `nutrition-and-diet-planner`, `maternal-and-family-wellness`, `sea-multilingual-health-navigator`), prompt templates, and a zero-auth read-only Remote MCP server (`https://healthvietnam.com/mcp`, 12 tools across 60 clinical calculators and 52 health quizzes; educational reference only, Zero-PHI)
 
 ---
 ## Announcements :eyes:
