@@ -79,6 +79,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 
 ### Testing & Evaluation
 
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare aligned model observations from repeated n8n workflows.
 - [Promptfoo](https://promptfoo.dev/) — Open-source prompt testing and evaluation
 - [PromptEval](https://prompt-eval.com/en) — Prompt scoring, optimisation, A/B testing, versioning, and CI regression checks.
 - [AI Prompt Architect](https://aipromptarchitect.co.uk/) — Professional prompt engineering platform with version control, semantic testing, and CI/CD integration.
