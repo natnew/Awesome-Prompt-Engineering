@@ -146,6 +146,7 @@ The field has evolved from crafting individual prompts to architecting complete 
 ##### [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering)
 ##### [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
 ##### [How to build an AI chief of staff with ChatGPT, Claude or Gemini (Opitor)](https://opitor.com/guides/how-to-build-an-ai-chief-of-staff)
+##### [trainwithagents: a free 7-day course where your own AI takes on a weekly task](https://trainwithagents.com/missions)
 
 ---
 ## Additional Resources
